@@ -28,3 +28,4 @@ Sitemap: https://allendowney.github.io/LifeExpectancy/sitemap.xml
 Sitemap: https://allendowney.github.io/SelectionSAT/sitemap.xml
 Sitemap: https://allendowney.github.io/PhysicalModelingInMatlab/sitemap.xml
 Sitemap: https://allendowney.github.io/DataQnA/sitemap.xml
+Sitemap: https://allendowney.github.io/LittleBookOfSemaphores/sitemap.xml
